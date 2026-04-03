@@ -1,0 +1,62 @@
+#skill {
+}
+.skill_inner {
+  @media (max-width: 800px) {
+    flex-direction: column;
+  }
+
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+.skill_title {
+  @media (max-width: 800px) {
+    width: 100%;
+    margin-bottom: 10vw;
+    font-size: 30px;
+    height: auto;
+    background: var(--mainBg-color);
+    top: 68px;
+  }
+
+  position: sticky;
+  top: 70px;
+  left: 0;
+
+  width: 48%;
+  height: 5vw;
+
+  font-size: 4vw;
+  font-family: var(--mainEng-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--black100);
+  border-bottom: 0.4vw solid var(--black);
+}
+.skill_desc {
+  @media (max-width: 800px) {
+    width: 100%;
+  }
+
+  width: 48%;
+
+  span {
+    @media (max-width: 800px) {
+      font-size: 20vw;
+    }
+
+    font-size: 5vw;
+    line-height: 1;
+    font-weight: 700;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    text-decoration: underline;
+    text-underline-position: under;
+  }
+  p {
+    font-size: 1.25rem;
+    margin-bottom: 30vh;
+  }
+}

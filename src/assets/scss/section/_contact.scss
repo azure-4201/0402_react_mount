@@ -1,0 +1,119 @@
+#contact {
+  height: 100vh;
+}
+.contact_inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+  @media (max-width: 800px) {
+    justify-content: center;
+  }
+}
+.contact_title {
+  color: var(--black100);
+  font-size: 8vw;
+  text-transform: uppercase;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.3vw;
+  white-space: nowrap;
+}
+.contact_txt {
+  width: 100%;
+  height: 40vh;
+  background: url(../../img/contact.jpg) no-repeat center center/cover;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: var(--white);
+  cursor: all-scroll;
+
+  .txt {
+    @media (max-width: 800px) {
+      font-size: 24px;
+    }
+    font-size: 3vw;
+    line-height: 1;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-align: center;
+    position: relative;
+    z-index: 100;
+  }
+}
+.contact_lines {
+  width: 100%;
+
+  .line {
+    display: block;
+    width: 100%;
+    height: 1px;
+    margin-bottom: 0.5vw;
+    background: var(--white) url(../../img/contact.jpg) top center/cover;
+    background-attachment: fixed;
+  }
+
+  &.top {
+    .line {
+      @media (max-width: 800px) {
+        display: block;
+      }
+      margin-top: 0.5vw;
+      display: none;
+
+      &:nth-child(1) {
+        height: 1px;
+      }
+      &:nth-child(2) {
+        height: 2px;
+      }
+      &:nth-child(3) {
+        height: 5px;
+      }
+      &:nth-child(4) {
+        height: 9px;
+      }
+      &:nth-child(5) {
+        height: 13px;
+      }
+      &:nth-child(6) {
+        height: 17px;
+      }
+      &:nth-child(7) {
+        height: 25px;
+      }
+    }
+  }
+  &.bottom {
+    .line {
+      &:nth-child(1) {
+        height: 25px;
+      }
+      &:nth-child(2) {
+        height: 17px;
+      }
+      &:nth-child(3) {
+        height: 13px;
+      }
+      &:nth-child(4) {
+        height: 9px;
+      }
+      &:nth-child(5) {
+        height: 5px;
+      }
+      &:nth-child(6) {
+        height: 2px;
+      }
+      &:nth-child(7) {
+        height: 1px;
+      }
+    }
+  }
+}
